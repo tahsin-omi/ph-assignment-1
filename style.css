@@ -1,0 +1,158 @@
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 20px 30px;
+    box-sizing: border-box;
+}
+input,button{
+margin:0;
+}
+
+.navbar-section{
+    display: flex;
+    justify-content: space-between;
+}
+.hero-section{
+    width: auto;
+    height: 480px;
+    background-color: #FEEAE9;
+    display: flex;
+    align-items: center;
+    border-radius: 15px;
+    
+}
+.hero-content{
+    padding-left: 35px;
+}
+.hero-content h2{
+    font-size: 56px;
+}
+.description{
+    color: #4E4E4E;
+    font-size: 16px;
+}
+.new{
+    font-size: 41px;
+    font-weight: 500;
+    color: #FF136F;
+}
+.btn{
+    padding: 12px 43px;
+     background-color: #FF136F;
+     border: none;
+     color: white;
+     font-size: 16px;
+     border-radius: 5px;
+}
+.category{
+    display: flex;
+    /* justify-content: space-between; */
+
+width: 100%;
+    
+}
+.item1{
+    display: flex;
+    
+    width: 360px;
+    height: 120px;
+    background-color: #FF9C35;
+    align-items: center;
+    justify-content:space-between;
+    border-radius: 10px;
+}
+.item2{
+    display: flex;
+    
+    width: 360px;
+    height: 120px;
+    background-color:#FF136F;
+    align-items: center;
+    justify-content:space-between;
+    border-radius: 10px;
+}
+.item3{
+    display: flex;
+    
+    width: 360px;
+    height: 120px;
+    background-color: #3F07F8;
+    align-items: center;
+    justify-content:space-between;
+    border-radius: 10px;
+}
+.content{
+    color:white;
+    font-size: 39px;
+    /* padding-left: 15px; */
+}
+.ctg{
+    font-size: 38px;
+    padding-top: 20px;
+}
+
+.btn-new{
+    padding: 12px 43px;
+     background-color:black;
+     border: none;
+     color: white;
+     font-size: 16px;
+     border-radius: 5px;
+}
+.shoe-item{
+    display: flex;
+    justify-content: center;
+    
+}
+.card-box{
+    border:solid black;
+    width: 370px;
+    align-items: center;
+    text-align: center;
+    border-radius: 17px;
+   
+}
+.price{
+    font-size: 25px;
+}
+
+.subscribe{
+    background-color: #FEEAE9;
+    padding: 100px 0;
+}
+.subscribe-content{
+    text-align: center;
+}
+
+.subscribe-content h2{
+    font-size: 32px;
+    margin-bottom: 3px;
+}
+
+.subscribe-content p{
+    color: gray;
+    margin-bottom: 30px;
+}
+.subscribe-box{
+    display: flex;
+    justify-content: center;
+}
+.subscribe-box input{
+    width: 400px;
+    padding: 15px;
+    border: none;
+    outline: none;
+    
+    border-radius: 5px 0 0 5px;
+    font-size: 23px;
+    color:gray;
+}
+.subscribe-box button{
+    padding: 15px 30px;
+    border: none;
+    background: linear-gradient(to right,#ff4b8b,#ff1f63);
+    color: white;
+    font-size: 23px;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    width: 160px;
+}
